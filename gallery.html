@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery | Kestrel Park Sports Club</title>
+  <meta name="description" content="Photo and video gallery from the Kestrel Park Sports Club 2026 season: football, basketball, netball, cricket, swimming and club life.">
+  <meta name="author" content="Saurabh Shah">
+  <meta name="theme-color" content="#0E2A47">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kestrel Park Sports Club">
+  <meta property="og:title" content="Gallery | Kestrel Park Sports Club">
+  <meta property="og:description" content="Photo and video gallery from the Kestrel Park Sports Club 2026 season: football, basketball, netball, cricket, swimming and club life.">
+  <meta property="og:image" content="images/og-image.jpg">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Kestrel Park Sports Club home">
+        <img src="images/logo.svg" alt="" width="46" height="46">
+        <span class="brand-text">Kestrel Park <small>Sports Club</small></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="nav-toggle-text">Menu</span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="sports.html">Sports</a></li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="fixtures.html">Fixtures</a></li>
+          <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a class="btn btn--small nav-cta" href="membership.html#plans">Join now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero on-dark">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li><span aria-current="page">Gallery</span></li>
+          </ol>
+        </nav>
+        <span class="eyebrow">Photos and video</span>
+        <h1>Gallery</h1>
+        <p class="lead">Moments from the 2026 season. Choose a thumbnail to see it full size.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="photos-title">
+      <div class="container">
+        <h2 id="photos-title">Season highlights</h2>
+        <ul class="filter-bar" aria-label="Filter images by sport">
+          <li><button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All</button></li>
+          <li><button class="filter-btn" type="button" data-filter="football" aria-pressed="false">Football</button></li>
+          <li><button class="filter-btn" type="button" data-filter="basketball" aria-pressed="false">Basketball</button></li>
+          <li><button class="filter-btn" type="button" data-filter="netball" aria-pressed="false">Netball</button></li>
+          <li><button class="filter-btn" type="button" data-filter="cricket" aria-pressed="false">Cricket</button></li>
+          <li><button class="filter-btn" type="button" data-filter="swimming" aria-pressed="false">Swimming</button></li>
+          <li><button class="filter-btn" type="button" data-filter="club" aria-pressed="false">Club life</button></li>
+        </ul>
+        <p class="visually-hidden" id="gallery-status" role="status" aria-live="polite"></p>
+        <ul class="gallery-grid">
+          <li data-category="football">
+            <button class="thumb" type="button" data-full="images/gallery/football-strike.webp" data-title="First-half strike" data-desc="An Under-14 Falcon lines up a shot on Field 2 during the winter finals." aria-label="Open larger image: First-half strike">
+              <img src="images/thumbs/football-strike-480.webp" srcset="images/thumbs/football-strike-480.webp 480w, images/gallery/football-strike-800.webp 800w" sizes="(min-width: 68.75em) 25vw, (min-width: 48em) 33vw, 50vw" width="480" height="320" loading="lazy" decoding="async" alt="Illustration of a footballer striking the ball on a green pitch">
+              <span class="thumb-label" aria-hidden="true">First-half strike</span>
+            </button>
+          </li>
+          <li data-category="football">
+            <button class="thumb" type="button" data-full="images/gallery/football-juniors.webp" data-title="Junior skills clinic" data-desc="Saturday morning clinic where our youngest players dribble through the cones." aria-label="Open larger image: Junior skills clinic">
+              <img src="images/thumbs/football-juniors-480.webp" srcset="images/thumbs/football-juniors-480.webp 480w, images/gallery/football-juniors-800.webp 800w" sizes="(min-width: 68.75em) 25vw, (min-width: 48em) 33vw, 50vw" width="480" height="320" loading="lazy" decoding="async" alt="Illustration of junior players running drills between training cones">
+              <span class="thumb-label" aria-hidden="true">Junior skills clinic</span>
+            </button>
+          </li>
+          <li data-category="basketball">
+            <button class="thumb" type="button" data-full="images/gallery/basketball-jumpshot.webp" data-title="Buzzer-beater" data-desc="Open Women guard rises for the last shot of the Kestrel Cup final." aria-label="Open larger image: Buzzer-beater">
+              <img src="images/thumbs/basketball-jumpshot-480.webp" srcset="images/thumbs/basketball-jumpshot-480.webp 480w, images/gallery/basketball-jumpshot-800.webp 800w" sizes="(min-width: 68.75em) 25vw, (min-width: 48em) 33vw, 50vw" width="480" height="320" loading="lazy" decoding="async" alt="Illustration of a basketball player taking a jump shot towards the hoop">
+              <span class="thumb-label" aria-hidden="true">Buzzer-beater</span>
+            </button>
+          </li>
+          <li data-category="basketball">
+            <button class="thumb" type="button" data-full="images/gallery/basketball-dribble.webp" data-title="Fast break" data-desc="Under-16 Hawks push the pace in the Thursday night competition." aria-label="Open larger image: Fast break">
+              <img src="images/thumbs/basketball-dribble-480.webp" srcset="images/thumbs/basketball-dribble-480.webp 480w, images/gallery/basketball-dribble-800.webp 800w" sizes="(min-width: 68.75em) 25vw, (min-width: 48em) 33vw, 50vw" width="480" height="320" loading="lazy" decoding="async" alt="Illustration of a basketball player dribbling up the court">
+              <span class="thumb-label" aria-hidden="true">Fast break</span>
+            </button>
+          </li>
+          <li data-category="netball">
+            <button class="thumb" type="button" data-full="images/gallery/netball-shooter.webp" data-title="Goal shooter focus" data-desc="A calm finish under the post in the 15s summer competition." aria-label="Open larger image: Goal shooter focus">
+              <img src="images/thumbs/netball-shooter-480.webp" srcset="images/thumbs/netball-shooter-480.webp 480w, images/gallery/netball-shooter-800.webp 800w" sizes="(min-width: 68.75em) 25vw, (min-width: 48em) 33vw, 50vw" width="480" height="320" loading="lazy" decoding="async" alt="Illustration of a netball goal shooter lining up a shot at the ring">
+              <span class="thumb-label" aria-hidden="true">Goal shooter focus</span>
+            </button>
+          </li>
+          <li data-category="netball">
+            <button class="thumb" type="button" data-full="images/gallery/netball-defence.webp" data-title="Arms up defence" data-desc="Our goal keeper contests every shot in the Opens semi-final." aria-label="Open larger image: Arms up defence">
+              <img src="images/thumbs/netball-defence-480.webp" srcset="images/thumbs/netball-defence-480.webp 480w, images/gallery/netball-defence-800.webp 800w" sizes="(min-width: 68.75em) 25vw, (min-width: 48em) 33vw, 50vw" width="480" height="320" loading="lazy" decoding="async" alt="Illustration of a netball defender contesting a shot with arms raised">
+              <span class="thumb-label" aria-hidden="true">Arms up defence</span>
+            </button>
+          </li>
+          <li data-category="cricket">
+            <button class="thumb" type="button" data-full="images/gallery/cricket-batter.webp" data-title="Cover drive" data-desc="Under-14 Kestrels opener finds the gap on the new turf wicket." aria-label="Open larger image: Cover drive">
+              <img src="images/thumbs/cricket-batter-480.webp" srcset="images/thumbs/cricket-batter-480.webp 480w, images/gallery/cricket-batter-800.webp 800w" sizes="(min-width: 68.75em) 25vw, (min-width: 48em) 33vw, 50vw" width="480" height="320" loading="lazy" decoding="async" alt="Illustration of a cricket batter driving the ball on a turf pitch">
+              <span class="thumb-label" aria-hidden="true">Cover drive</span>
+            </button>
+          </li>
+          <li data-category="cricket">
+            <button class="thumb" type="button" data-full="images/gallery/cricket-bowler.webp" data-title="Opening spell" data-desc="Over-35s seamer at the top of his action on a bright summer morning." aria-label="Open larger image: Opening spell">
+              <img src="images/thumbs/cricket-bowler-480.webp" srcset="images/thumbs/cricket-bowler-480.webp 480w, images/gallery/cricket-bowler-800.webp 800w" sizes="(min-width: 68.75em) 25vw, (min-width: 48em) 33vw, 50vw" width="480" height="320" loading="lazy" decoding="async" alt="Illustration of a cricket bowler at the top of the bowling action">
+              <span class="thumb-label" aria-hidden="true">Opening spell</span>
+            </button>
+          </li>
+          <li data-category="swimming">
+            <button class="thumb" type="button" data-full="images/gallery/swimming-squad.webp" data-title="Squad session" data-desc="Junior squad freestyle sets at the Kestrel Aquatic Centre." aria-label="Open larger image: Squad session">
+              <img src="images/thumbs/swimming-squad-480.webp" srcset="images/thumbs/swimming-squad-480.webp 480w, images/gallery/swimming-squad-800.webp 800w" sizes="(min-width: 68.75em) 25vw, (min-width: 48em) 33vw, 50vw" width="480" height="320" loading="lazy" decoding="async" alt="Illustration of a swimmer doing freestyle between lane ropes">
+              <span class="thumb-label" aria-hidden="true">Squad session</span>
+            </button>
+          </li>
+          <li data-category="club">
+            <button class="thumb" type="button" data-full="images/gallery/club-funrun.webp" data-title="Kestrel 5K fun run" data-desc="Members, families and neighbours ran 5 km to raise funds for new goals." aria-label="Open larger image: Kestrel 5K fun run">
+              <img src="images/thumbs/club-funrun-480.webp" srcset="images/thumbs/club-funrun-480.webp 480w, images/gallery/club-funrun-800.webp 800w" sizes="(min-width: 68.75em) 25vw, (min-width: 48em) 33vw, 50vw" width="480" height="320" loading="lazy" decoding="async" alt="Illustration of a runner at the club community fun run">
+              <span class="thumb-label" aria-hidden="true">Kestrel 5K fun run</span>
+            </button>
+          </li>
+          <li data-category="club">
+            <button class="thumb" type="button" data-full="images/gallery/club-grandfinal.webp" data-title="Grand final glory" data-desc="The Under-14 Falcons lift the 2026 premiership trophy." aria-label="Open larger image: Grand final glory">
+              <img src="images/thumbs/club-grandfinal-480.webp" srcset="images/thumbs/club-grandfinal-480.webp 480w, images/gallery/club-grandfinal-800.webp 800w" sizes="(min-width: 68.75em) 25vw, (min-width: 48em) 33vw, 50vw" width="480" height="320" loading="lazy" decoding="async" alt="Illustration of club players celebrating a grand final win with the trophy">
+              <span class="thumb-label" aria-hidden="true">Grand final glory</span>
+            </button>
+          </li>
+          <li data-category="club">
+            <button class="thumb" type="button" data-full="images/gallery/club-clubhouse.webp" data-title="Clubhouse under lights" data-desc="Our home ground and clubhouse as the floodlights come on." aria-label="Open larger image: Clubhouse under lights">
+              <img src="images/thumbs/club-clubhouse-480.webp" srcset="images/thumbs/club-clubhouse-480.webp 480w, images/gallery/club-clubhouse-800.webp 800w" sizes="(min-width: 68.75em) 25vw, (min-width: 48em) 33vw, 50vw" width="480" height="320" loading="lazy" decoding="async" alt="Illustration of the Kestrel Park clubhouse under floodlights at sunset">
+              <span class="thumb-label" aria-hidden="true">Clubhouse under lights</span>
+            </button>
+          </li>
+        </ul>
+        <p class="sample-note">All gallery images are original illustrations created for this site, so no photos of real players (including children) are published.</p>
+      </div>
+    </section>
+
+    <section class="section section--white" aria-labelledby="video-title">
+      <div class="container gallery-video">
+        <div>
+          <div class="video-wrap">
+            <video controls preload="none" playsinline poster="video/club-promo-poster.webp" width="1280" height="720" aria-describedby="video-transcript">
+              <source src="video/club-promo.webm" type="video/webm">
+              <source src="video/club-promo.mp4" type="video/mp4">
+              <track kind="captions" src="video/club-promo-en.vtt" srclang="en" label="English" default>
+              Your browser cannot play this video. <a href="video/club-promo.mp4">Download the club video (MP4, 0.5 MB)</a>.
+            </video>
+          </div>
+          <details class="transcript" id="video-transcript">
+            <summary>Read the video transcript</summary>
+            <p>The video has no sound. On screen: the Kestrel Park Sports Club badge and the words "Homebush, since 1987". Then three scenes: "Play. Five sports. Every age. Every ability." over a footballer; "Belong. 1,200 members. One club family." over players lifting a trophy; and "Rise. Qualified coaches who help you grow." over a basketball player. It ends with "Winter 2027 registrations now open" and a "Join the club" button.</p>
+          </details>
+        </div>
+        <div>
+          <span class="eyebrow">Club video</span>
+          <h2 id="video-title">2026 season promo</h2>
+          <p class="lead">A 12-second film made from our club artwork. It is offered in WebM and MP4 and loads only when you press play.</p>
+          <p>Captions are switched on by default and can be turned off in the video controls.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title">
+    <button class="icon-btn lightbox-close" type="button" aria-label="Close image viewer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <figure>
+      <img class="lightbox-img" src="images/gallery/football-strike.webp" width="1200" height="800" alt="">
+      <figcaption>
+        <span class="lightbox-meta"><span class="lightbox-title" id="lightbox-title">Image</span><span class="lightbox-count" aria-live="polite"></span></span>
+        <span class="lightbox-desc"></span>
+      </figcaption>
+    </figure>
+    <div class="lightbox-controls">
+      <button class="icon-btn" type="button" data-lb-prev aria-label="Previous image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 6l-6 6 6 6"/></svg></button>
+      <button class="icon-btn" type="button" data-lb-next aria-label="Next image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></button>
+    </div>
+  </dialog>
+
+  <footer class="site-footer on-dark">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="Kestrel Park Sports Club home">
+          <img src="images/logo.svg" alt="" width="46" height="46">
+          <span class="brand-text">Kestrel Park <small>Sports Club</small></span>
+        </a>
+        <p>A not-for-profit community club for every age and ability. Play. Belong. Rise.</p>
+        <ul class="social-list">
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Kestrel Park on Instagram (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg></a></li>
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Kestrel Park on Facebook (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a></li>
+          <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="Kestrel Park on YouTube (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="6" width="20" height="12" rx="4"/><path d="M10 9.5l5 2.5-5 2.5z" fill="currentColor"/></svg></a></li>
+        </ul>
+      </div>
+
+      <nav aria-label="Footer">
+        <h2>Explore</h2>
+        <ul class="footer-links">
+            <li><a href="about.html">About</a></li>
+            <li><a href="sports.html">Sports</a></li>
+            <li><a href="membership.html">Membership</a></li>
+            <li><a href="fixtures.html">Fixtures</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="privacy.html">Privacy and accessibility</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h2>Visit us</h2>
+        <address class="footer-contact">
+          <span>18 Kestrel Parade, Homebush NSW 2140</span>
+          <a href="tel:+61255501987">(02) 5550 1987</a>
+          <a href="mailto:hello@kestrelpark.example">hello@kestrelpark.example</a>
+        </address>
+      </div>
+
+      <div>
+        <h2>Clubhouse hours</h2>
+        <dl class="hours">
+          <dt>Mon to Fri</dt><dd>4 pm to 9 pm</dd>
+          <dt>Saturday</dt><dd>7 am to 6 pm</dd>
+          <dt>Sunday</dt><dd>8 am to 2 pm</dd>
+        </dl>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span data-year>2026</span> Kestrel Park Sports Club Inc. All rights reserved.</p>
+      <p>Designed and built by Saurabh Shah for ICT726.</p>
+      <p class="disclaimer">Kestrel Park Sports Club is a fictional business created for a university assignment. All names, quotes, prices, fixtures and contact details are placeholders, and all artwork was made for this site.</p>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/gallery.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sports | Kestrel Park Sports Club</title>
+  <meta name="description" content="Football, basketball, netball, cricket and swimming programs at Kestrel Park Sports Club, with training times, age groups and free trial sessions.">
+  <meta name="author" content="Saurabh Shah">
+  <meta name="theme-color" content="#0E2A47">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kestrel Park Sports Club">
+  <meta property="og:title" content="Sports | Kestrel Park Sports Club">
+  <meta property="og:description" content="Football, basketball, netball, cricket and swimming programs at Kestrel Park Sports Club, with training times, age groups and free trial sessions.">
+  <meta property="og:image" content="images/og-image.jpg">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Kestrel Park Sports Club home">
+        <img src="images/logo.svg" alt="" width="46" height="46">
+        <span class="brand-text">Kestrel Park <small>Sports Club</small></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="nav-toggle-text">Menu</span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="sports.html" aria-current="page">Sports</a></li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="fixtures.html">Fixtures</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a class="btn btn--small nav-cta" href="membership.html#plans">Join now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero on-dark">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li><span aria-current="page">Sports</span></li>
+          </ol>
+        </nav>
+        <span class="eyebrow">Programs and training</span>
+        <h1>Our sports</h1>
+        <p class="lead">Five sports, seventeen programs and a free trial session in every one.</p>
+      </div>
+    </section>
+
+    <nav class="subnav" aria-label="Sports on this page">
+      <div class="container">
+        <ul>
+          <li><a href="#finder">Program finder</a></li>
+          <li><a href="#football">Football</a></li>
+          <li><a href="#basketball">Basketball</a></li>
+          <li><a href="#netball">Netball</a></li>
+          <li><a href="#cricket">Cricket</a></li>
+          <li><a href="#swimming">Swimming</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <section class="section" id="finder" aria-labelledby="finder-title">
+      <div class="container">
+        <div class="finder">
+          <h2 id="finder-title">Find a program</h2>
+          <p>Choose a sport and an age group to see the programs that suit you.</p>
+          <div class="finder-controls">
+            <div class="field">
+              <label for="finder-sport">Sport</label>
+              <select class="select" id="finder-sport">
+                <option value="all">All sports</option>
+                <option value="football">Football</option>
+                <option value="basketball">Basketball</option>
+                <option value="netball">Netball</option>
+                <option value="cricket">Cricket</option>
+                <option value="swimming">Swimming</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="finder-age">Age group</label>
+              <select class="select" id="finder-age">
+                <option value="all">All ages</option>
+                <option value="junior">Juniors (5 to 17)</option>
+                <option value="senior">Adults (18+)</option>
+                <option value="masters">Masters (35+)</option>
+                <option value="allabilities">All abilities</option>
+              </select>
+            </div>
+          </div>
+          <p class="finder-status" id="finder-status" role="status" aria-live="polite">17 programs match.</p>
+          <ul class="grid program-grid">
+            <li class="program" data-sport="football" data-age="junior"><span class="badge">Football</span><h3>Mini Kestrels</h3><p>Ages 5 to 8. Fun games and skills on Saturday mornings.</p></li>
+            <li class="program" data-sport="football" data-age="junior"><span class="badge">Football</span><h3>Junior Football</h3><p>Under 9 to Under 17. Boys', girls' and mixed teams.</p></li>
+            <li class="program" data-sport="football" data-age="senior"><span class="badge">Football</span><h3>Senior Football</h3><p>Men's and women's teams in the local league.</p></li>
+            <li class="program" data-sport="football" data-age="allabilities junior senior"><span class="badge badge--orange">Football</span><h3>All Abilities Football</h3><p>Ages 8+. Small-sided games for players with disability.</p></li>
+            <li class="program" data-sport="basketball" data-age="junior"><span class="badge">Basketball</span><h3>Junior Basketball</h3><p>Ages 8 to 17. Thursday night competition.</p></li>
+            <li class="program" data-sport="basketball" data-age="senior"><span class="badge">Basketball</span><h3>Open Basketball</h3><p>Men's and women's teams, Monday and Wednesday nights.</p></li>
+            <li class="program" data-sport="basketball" data-age="masters"><span class="badge">Basketball</span><h3>Walking Basketball</h3><p>Ages 45+. No running, no jumping, plenty of laughs.</p></li>
+            <li class="program" data-sport="netball" data-age="junior"><span class="badge">Netball</span><h3>Netball Starters</h3><p>Ages 5 to 10. Modified rules and lower rings.</p></li>
+            <li class="program" data-sport="netball" data-age="junior"><span class="badge">Netball</span><h3>Junior Netball</h3><p>Ages 11 to 17. Saturday competition.</p></li>
+            <li class="program" data-sport="netball" data-age="senior"><span class="badge">Netball</span><h3>Open and Mixed Netball</h3><p>Ages 18+. Competitive and social leagues.</p></li>
+            <li class="program" data-sport="cricket" data-age="junior"><span class="badge">Cricket</span><h3>Cricket Starters</h3><p>Ages 5 to 10. Soft-ball games, Friday evenings.</p></li>
+            <li class="program" data-sport="cricket" data-age="junior"><span class="badge">Cricket</span><h3>Junior Cricket</h3><p>Under 12 to Under 16. Saturday mornings in summer.</p></li>
+            <li class="program" data-sport="cricket" data-age="senior"><span class="badge">Cricket</span><h3>Senior Grades</h3><p>Two-day and one-day grades on Saturdays.</p></li>
+            <li class="program" data-sport="cricket" data-age="masters"><span class="badge">Cricket</span><h3>Over-35s Cricket</h3><p>Sunday 30-over games for experienced players.</p></li>
+            <li class="program" data-sport="swimming" data-age="junior"><span class="badge">Swimming</span><h3>Junior Squad</h3><p>Ages 8 to 17. Must swim 50 m freestyle.</p></li>
+            <li class="program" data-sport="swimming" data-age="senior masters"><span class="badge">Swimming</span><h3>Adult Squad</h3><p>Ages 18+. Fitness and masters racing.</p></li>
+            <li class="program" data-sport="swimming" data-age="allabilities junior senior"><span class="badge badge--orange">Swimming</span><h3>All-Abilities Swim</h3><p>Ages 8+. One-to-four coach ratio.</p></li>
+          </ul>
+          <p class="no-results" id="finder-empty" hidden>No programs match that choice yet. <a href="contact.html">Tell us what you would like to play</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <section class="sport-section reveal" id="football" aria-labelledby="football-title">
+          <figure>
+            <img src="images/gallery/football-strike-800.webp" srcset="images/gallery/football-strike-800.webp 800w, images/gallery/football-strike.webp 1200w" sizes="(min-width: 68.75em) 50vw, 100vw" width="800" height="533" loading="lazy" decoding="async" alt="Illustration of a footballer striking the ball on a green pitch">
+          </figure>
+          <div>
+            <span class="eyebrow">Winter season, April to August</span>
+            <h2 id="football-title">Football</h2>
+            <p>Football is where the club began. We field teams from Mini Kestrels to senior men's and women's sides, all coached by volunteers with community coaching accreditation.</p>
+            <ul class="chip-list"><li>Ages 5+</li><li>Boys, girls and mixed</li><li>All abilities</li></ul>
+            <div class="table-wrap" role="region" aria-label="Football training times" tabindex="0">
+              <table>
+                <caption>Football training times</caption>
+                <thead><tr><th scope="col">Day</th><th scope="col">Group</th><th scope="col">Time</th><th scope="col">Venue</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Tuesday</th><td>Mini Kestrels and Under 9 to 12</td><td>5:00 to 6:00 pm</td><td>Field 3</td></tr>
+                  <tr><th scope="row">Thursday</th><td>Under 13 to 17</td><td>5:30 to 7:00 pm</td><td>Fields 1 and 2</td></tr>
+                  <tr><th scope="row">Wednesday</th><td>Senior teams</td><td>7:00 to 8:30 pm</td><td>Field 1 (lights)</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <a class="text-link" href="contact.html">Book a free trial session <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </section>
+      <section class="sport-section reveal" id="basketball" aria-labelledby="basketball-title">
+          <figure>
+            <img src="images/gallery/basketball-jumpshot-800.webp" srcset="images/gallery/basketball-jumpshot-800.webp 800w, images/gallery/basketball-jumpshot.webp 1200w" sizes="(min-width: 68.75em) 50vw, 100vw" width="800" height="533" loading="lazy" decoding="async" alt="Illustration of a basketball player taking a jump shot towards the hoop">
+          </figure>
+          <div>
+            <span class="eyebrow">All year, four terms</span>
+            <h2 id="basketball-title">Basketball</h2>
+            <p>Our basketball program runs at the Kestrel Indoor Centre all year. Juniors play a Thursday night competition and adults play on Monday and Wednesday nights.</p>
+            <ul class="chip-list"><li>Ages 8+</li><li>Indoor, all year</li><li>Walking basketball 45+</li></ul>
+            <div class="table-wrap" role="region" aria-label="Basketball training times" tabindex="0">
+              <table>
+                <caption>Basketball training times</caption>
+                <thead><tr><th scope="col">Day</th><th scope="col">Group</th><th scope="col">Time</th><th scope="col">Venue</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Monday</th><td>Open Men</td><td>7:00 to 9:00 pm</td><td>Court 1</td></tr>
+                  <tr><th scope="row">Wednesday</th><td>Open Women</td><td>7:00 to 9:00 pm</td><td>Court 1</td></tr>
+                  <tr><th scope="row">Thursday</th><td>Juniors (8 to 17)</td><td>4:30 to 7:30 pm</td><td>Courts 1 and 2</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <a class="text-link" href="contact.html">Book a free trial session <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </section>
+      <section class="sport-section reveal" id="netball" aria-labelledby="netball-title">
+          <figure>
+            <img src="images/gallery/netball-shooter-800.webp" srcset="images/gallery/netball-shooter-800.webp 800w, images/gallery/netball-shooter.webp 1200w" sizes="(min-width: 68.75em) 50vw, 100vw" width="800" height="533" loading="lazy" decoding="async" alt="Illustration of a netball goal shooter lining up a shot at the ring">
+          </figure>
+          <div>
+            <span class="eyebrow">Autumn and winter, plus summer social</span>
+            <h2 id="netball-title">Netball</h2>
+            <p>Netball Starters use lower rings and modified rules so younger players can enjoy early success. Junior and open teams play in the Saturday competition.</p>
+            <ul class="chip-list"><li>Ages 5+</li><li>Girls, boys and mixed</li><li>Social league</li></ul>
+            <div class="table-wrap" role="region" aria-label="Netball training times" tabindex="0">
+              <table>
+                <caption>Netball training times</caption>
+                <thead><tr><th scope="col">Day</th><th scope="col">Group</th><th scope="col">Time</th><th scope="col">Venue</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Tuesday</th><td>Netball Starters</td><td>4:30 to 5:30 pm</td><td>Courts 1 and 2</td></tr>
+                  <tr><th scope="row">Wednesday</th><td>Juniors (11 to 17)</td><td>5:00 to 6:30 pm</td><td>Courts 1 to 4</td></tr>
+                  <tr><th scope="row">Thursday</th><td>Mixed social league</td><td>7:00 to 9:00 pm</td><td>Indoor Centre</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <a class="text-link" href="contact.html">Book a free trial session <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </section>
+      <section class="sport-section reveal" id="cricket" aria-labelledby="cricket-title">
+          <figure>
+            <img src="images/gallery/cricket-batter-800.webp" srcset="images/gallery/cricket-batter-800.webp 800w, images/gallery/cricket-batter.webp 1200w" sizes="(min-width: 68.75em) 50vw, 100vw" width="800" height="533" loading="lazy" decoding="async" alt="Illustration of a cricket batter driving the ball on a turf pitch">
+          </figure>
+          <div>
+            <span class="eyebrow">Summer season, October to March</span>
+            <h2 id="cricket-title">Cricket</h2>
+            <p>Our cricket section plays on a turf wicket that members prepare every week. We run junior teams, two senior grades and an Over-35s side.</p>
+            <ul class="chip-list"><li>Ages 5+</li><li>Turf and synthetic pitches</li><li>Over-35s</li></ul>
+            <div class="table-wrap" role="region" aria-label="Cricket training times" tabindex="0">
+              <table>
+                <caption>Cricket training times</caption>
+                <thead><tr><th scope="col">Day</th><th scope="col">Group</th><th scope="col">Time</th><th scope="col">Venue</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Tuesday</th><td>Juniors (Under 12 to 16)</td><td>5:00 to 6:30 pm</td><td>Nets</td></tr>
+                  <tr><th scope="row">Thursday</th><td>Senior grades</td><td>5:30 to 7:30 pm</td><td>Nets and centre wicket</td></tr>
+                  <tr><th scope="row">Friday</th><td>Cricket Starters</td><td>5:00 to 6:00 pm</td><td>Kestrel Oval</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <a class="text-link" href="contact.html">Book a free trial session <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </section>
+      <section class="sport-section reveal" id="swimming" aria-labelledby="swimming-title">
+          <figure>
+            <img src="images/gallery/swimming-squad-800.webp" srcset="images/gallery/swimming-squad-800.webp 800w, images/gallery/swimming-squad.webp 1200w" sizes="(min-width: 68.75em) 50vw, 100vw" width="800" height="533" loading="lazy" decoding="async" alt="Illustration of a swimmer doing freestyle between lane ropes">
+          </figure>
+          <div>
+            <span class="eyebrow">All year, with a summer carnival</span>
+            <h2 id="swimming-title">Swimming</h2>
+            <p>Squads train at the Kestrel Aquatic Centre. Swimmers move up when they are ready, and our All-Abilities program has one coach for every four swimmers.</p>
+            <ul class="chip-list"><li>Ages 8+</li><li>Must swim 50 m for squads</li><li>All-abilities lanes</li></ul>
+            <div class="table-wrap" role="region" aria-label="Swimming training times" tabindex="0">
+              <table>
+                <caption>Swimming training times</caption>
+                <thead><tr><th scope="col">Day</th><th scope="col">Group</th><th scope="col">Time</th><th scope="col">Venue</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Monday</th><td>Junior squad</td><td>5:00 to 6:00 pm</td><td>Lanes 1 to 4</td></tr>
+                  <tr><th scope="row">Wednesday</th><td>Adult squad</td><td>6:00 to 7:00 am</td><td>Lanes 5 to 8</td></tr>
+                  <tr><th scope="row">Saturday</th><td>All-Abilities swim</td><td>11:00 am to 12:00 pm</td><td>Lanes 1 to 3</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <a class="text-link" href="contact.html">Book a free trial session <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </section>
+    </div>
+  </main>
+
+  <footer class="site-footer on-dark">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="Kestrel Park Sports Club home">
+          <img src="images/logo.svg" alt="" width="46" height="46">
+          <span class="brand-text">Kestrel Park <small>Sports Club</small></span>
+        </a>
+        <p>A not-for-profit community club for every age and ability. Play. Belong. Rise.</p>
+        <ul class="social-list">
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Kestrel Park on Instagram (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg></a></li>
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Kestrel Park on Facebook (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a></li>
+          <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="Kestrel Park on YouTube (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="6" width="20" height="12" rx="4"/><path d="M10 9.5l5 2.5-5 2.5z" fill="currentColor"/></svg></a></li>
+        </ul>
+      </div>
+
+      <nav aria-label="Footer">
+        <h2>Explore</h2>
+        <ul class="footer-links">
+            <li><a href="about.html">About</a></li>
+            <li><a href="sports.html">Sports</a></li>
+            <li><a href="membership.html">Membership</a></li>
+            <li><a href="fixtures.html">Fixtures</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="privacy.html">Privacy and accessibility</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h2>Visit us</h2>
+        <address class="footer-contact">
+          <span>18 Kestrel Parade, Homebush NSW 2140</span>
+          <a href="tel:+61255501987">(02) 5550 1987</a>
+          <a href="mailto:hello@kestrelpark.example">hello@kestrelpark.example</a>
+        </address>
+      </div>
+
+      <div>
+        <h2>Clubhouse hours</h2>
+        <dl class="hours">
+          <dt>Mon to Fri</dt><dd>4 pm to 9 pm</dd>
+          <dt>Saturday</dt><dd>7 am to 6 pm</dd>
+          <dt>Sunday</dt><dd>8 am to 2 pm</dd>
+        </dl>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span data-year>2026</span> Kestrel Park Sports Club Inc. All rights reserved.</p>
+      <p>Designed and built by Saurabh Shah for ICT726.</p>
+      <p class="disclaimer">Kestrel Park Sports Club is a fictional business created for a university assignment. All names, quotes, prices, fixtures and contact details are placeholders, and all artwork was made for this site.</p>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

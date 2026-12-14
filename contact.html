@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Kestrel Park Sports Club</title>
+  <meta name="description" content="Contact Kestrel Park Sports Club about free trials, memberships, junior programs, volunteering or sponsorship. Find our address, phone and hours.">
+  <meta name="author" content="Saurabh Shah">
+  <meta name="theme-color" content="#0E2A47">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kestrel Park Sports Club">
+  <meta property="og:title" content="Contact | Kestrel Park Sports Club">
+  <meta property="og:description" content="Contact Kestrel Park Sports Club about free trials, memberships, junior programs, volunteering or sponsorship. Find our address, phone and hours.">
+  <meta property="og:image" content="images/og-image.jpg">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Kestrel Park Sports Club home">
+        <img src="images/logo.svg" alt="" width="46" height="46">
+        <span class="brand-text">Kestrel Park <small>Sports Club</small></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="nav-toggle-text">Menu</span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="sports.html">Sports</a></li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="fixtures.html">Fixtures</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+        <a class="btn btn--small nav-cta" href="membership.html#plans">Join now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero on-dark">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li><span aria-current="page">Contact</span></li>
+          </ol>
+        </nav>
+        <span class="eyebrow">Get in touch</span>
+        <h1>Contact us</h1>
+        <p class="lead">Questions about joining, trials, sponsorship or volunteering? We reply within two business days.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Contact form and details">
+      <div class="container contact-grid">
+        <div class="form-card">
+          <h2>Send us a message</h2>
+          <p class="form-intro">Fill in the form and the right volunteer will get back to you.</p>
+          <p class="required-note">Fields marked <span class="req" aria-hidden="true">*</span><span class="visually-hidden">with an asterisk</span> are required.</p>
+
+          <div class="error-summary" id="error-summary" role="alert" tabindex="-1" hidden>
+            <h2>There is a problem with your message</h2>
+            <ul></ul>
+          </div>
+
+          <form id="contact-form" action="#" method="post" novalidate>
+            <div class="form-grid form-grid--two">
+              <div class="field" id="field-fullname">
+                <label for="fullname">Full name <span class="req" aria-hidden="true">*</span></label>
+                <input class="input" id="fullname" name="fullname" type="text" autocomplete="name" required minlength="2" maxlength="60" aria-describedby="fullname-error">
+                <p class="error-msg" id="fullname-error" aria-live="polite"></p>
+              </div>
+              <div class="field" id="field-email">
+                <label for="email">Email address <span class="req" aria-hidden="true">*</span></label>
+                <input class="input" id="email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="email-hint email-error">
+                <span class="hint" id="email-hint">We only use this to reply to you.</span>
+                <p class="error-msg" id="email-error" aria-live="polite"></p>
+              </div>
+
+              <fieldset class="field field--full">
+                <legend>How should we contact you?</legend>
+                <div class="radio-row">
+                  <label class="radio-pill"><input type="radio" name="contactMethod" value="email" checked><span>Email</span></label>
+                  <label class="radio-pill"><input type="radio" name="contactMethod" value="phone"><span>Phone call</span></label>
+                </div>
+              </fieldset>
+
+              <div class="field" id="field-phone">
+                <label for="phone">Phone number <span class="req" id="phone-req" aria-hidden="true" hidden>*</span><span class="optional-tag" id="phone-optional">(optional)</span></label>
+                <span class="hint" id="phone-hint">Australian number, for example 0412 345 678.</span>
+                <input class="input" id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" pattern="[0-9 +()-]{8,16}" aria-describedby="phone-hint phone-error">
+                <p class="error-msg" id="phone-error" aria-live="polite"></p>
+              </div>
+              <div class="field" id="field-enquiry">
+                <label for="enquiry">Enquiry about <span class="req" aria-hidden="true">*</span></label>
+                <span class="hint" id="enquiry-hint">Choose the closest match.</span>
+                <select class="select" id="enquiry" name="enquiry" required aria-describedby="enquiry-hint enquiry-error">
+                  <option value="">Please choose</option>
+                  <option value="trial">Booking a free trial</option>
+                  <option value="membership">Membership and fees</option>
+                  <option value="juniors">Junior programs</option>
+                  <option value="allabilities">All Abilities programs</option>
+                  <option value="volunteering">Volunteering or coaching</option>
+                  <option value="sponsorship">Sponsorship</option>
+                  <option value="other">Something else</option>
+                </select>
+                <p class="error-msg" id="enquiry-error" aria-live="polite"></p>
+              </div>
+
+              <div class="field field--full" id="field-message">
+                <label for="message">Message <span class="req" aria-hidden="true">*</span></label>
+                <span class="hint" id="message-hint">Between 20 and 500 characters. Please do not include medical or payment details.</span>
+                <textarea class="textarea" id="message" name="message" required minlength="20" maxlength="600" aria-describedby="message-hint message-count message-error"></textarea>
+                <span class="char-count" id="message-count">0 / 500 characters</span>
+                <p class="error-msg" id="message-error" aria-live="polite"></p>
+              </div>
+
+              <div class="field field--full" id="field-consent">
+                <div class="checkbox">
+                  <input id="consent" name="consent" type="checkbox" required aria-describedby="consent-error">
+                  <label for="consent">I agree that the club can use my details to reply to this message, as explained in the <a href="privacy.html">privacy statement</a>. <span class="req" aria-hidden="true">*</span></label>
+                </div>
+                <p class="error-msg" id="consent-error" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="form-actions mt-l">
+              <button class="btn" type="submit">Send message <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+              <button class="btn-reset" type="reset">Clear form</button>
+            </div>
+          </form>
+
+          <div class="success-panel" id="form-success" hidden>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.8 2.8L16.5 9.5"/></svg>
+            <h2 tabindex="-1">Thanks, <span id="success-name">friend</span>!</h2>
+            <p>Your message is ready. On the live site we would reply to <strong id="success-email"></strong> within two business days.</p>
+            <p class="required-note">This is a demonstration form on a static website, so nothing was sent or stored.</p>
+            <button class="btn btn--navy" type="button" id="send-another">Send another message</button>
+          </div>
+        </div>
+
+        <aside class="info-stack" aria-label="Club contact details">
+          <div class="info-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><div><h3>Visit</h3><address>18 Kestrel Parade<br>Homebush NSW 2140</address></div></div>
+          <div class="info-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><div><h3>Call</h3><p><a href="tel:+61255501987">(02) 5550 1987</a><br>Weekdays 4 pm to 9 pm</p></div></div>
+          <div class="info-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><div><h3>Email</h3><p><a href="mailto:hello@kestrelpark.example">hello@kestrelpark.example</a><br>Registrations: <a href="mailto:join@kestrelpark.example">join@kestrelpark.example</a></p></div></div>
+          <div class="info-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><h3>Clubhouse hours</h3>
+            <dl class="hours"><dt>Mon to Fri</dt><dd>4 pm to 9 pm</dd><dt>Saturday</dt><dd>7 am to 6 pm</dd><dt>Sunday</dt><dd>8 am to 2 pm</dd></dl></div></div>
+          <figure class="map-card">
+          <svg viewBox="0 0 400 260" role="img" aria-labelledby="map-t map-d">
+            <title id="map-t">Map showing Kestrel Park Sports Club</title>
+            <desc id="map-d">The club is on Kestrel Parade, an eight-minute walk south-west of the train station.</desc>
+            <rect width="400" height="260" fill="#EEF1E8"/>
+            <rect x="40" y="120" width="190" height="110" rx="10" fill="#9FD0B4"/>
+            <g stroke="#ffffff" stroke-width="14" stroke-linecap="round" fill="none"><path d="M0 95 H400"/><path d="M260 0 V260"/><path d="M0 245 Q150 230 260 160"/></g>
+            <g stroke="#C9CFC0" stroke-width="2" fill="none"><path d="M0 95 H400"/><path d="M260 0 V260"/></g>
+            <path d="M0 40 H400" stroke="#0E2A47" stroke-width="5" stroke-dasharray="14 8"/>
+            <rect x="300" y="28" width="70" height="24" rx="4" fill="#0E2A47"/>
+            <text x="335" y="45" font-family="Barlow, sans-serif" font-size="12" font-weight="600" fill="#fff" text-anchor="middle">Station</text>
+            <text x="140" y="88" font-family="Barlow, sans-serif" font-size="12" font-weight="600" fill="#4A5868" text-anchor="middle">Kestrel Parade</text>
+            <text x="120" y="200" font-family="Barlow, sans-serif" font-size="12" font-weight="600" fill="#17654A" text-anchor="middle">Kestrel Oval</text>
+            <path d="M300 52 C 300 80, 200 80, 150 125" fill="none" stroke="#F28C28" stroke-width="3" stroke-dasharray="4 6"/>
+            <g transform="translate(150 150)"><path d="M0 0 C-14 -16 -16 -24 -16 -30 A16 16 0 0 1 16 -30 C16 -24 14 -16 0 0Z" fill="#F28C28" stroke="#0E2A47" stroke-width="3"/><circle cy="-30" r="6" fill="#0E2A47"/></g>
+          </svg>
+            <figcaption>Illustrated map, not to scale. Free parking on Kestrel Parade; bike racks at the clubhouse.</figcaption>
+          </figure>
+          <div class="info-card"><div><h3>Follow the club</h3><p>Match photos, results and news every week.</p>
+            <ul class="social-list">
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Kestrel Park on Instagram (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg></a></li>
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Kestrel Park on Facebook (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a></li>
+          <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="Kestrel Park on YouTube (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="6" width="20" height="12" rx="4"/><path d="M10 9.5l5 2.5-5 2.5z" fill="currentColor"/></svg></a></li>
+        </ul></div></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer on-dark">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="Kestrel Park Sports Club home">
+          <img src="images/logo.svg" alt="" width="46" height="46">
+          <span class="brand-text">Kestrel Park <small>Sports Club</small></span>
+        </a>
+        <p>A not-for-profit community club for every age and ability. Play. Belong. Rise.</p>
+        <ul class="social-list">
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Kestrel Park on Instagram (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg></a></li>
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Kestrel Park on Facebook (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a></li>
+          <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="Kestrel Park on YouTube (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="6" width="20" height="12" rx="4"/><path d="M10 9.5l5 2.5-5 2.5z" fill="currentColor"/></svg></a></li>
+        </ul>
+      </div>
+
+      <nav aria-label="Footer">
+        <h2>Explore</h2>
+        <ul class="footer-links">
+            <li><a href="about.html">About</a></li>
+            <li><a href="sports.html">Sports</a></li>
+            <li><a href="membership.html">Membership</a></li>
+            <li><a href="fixtures.html">Fixtures</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="privacy.html">Privacy and accessibility</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h2>Visit us</h2>
+        <address class="footer-contact">
+          <span>18 Kestrel Parade, Homebush NSW 2140</span>
+          <a href="tel:+61255501987">(02) 5550 1987</a>
+          <a href="mailto:hello@kestrelpark.example">hello@kestrelpark.example</a>
+        </address>
+      </div>
+
+      <div>
+        <h2>Clubhouse hours</h2>
+        <dl class="hours">
+          <dt>Mon to Fri</dt><dd>4 pm to 9 pm</dd>
+          <dt>Saturday</dt><dd>7 am to 6 pm</dd>
+          <dt>Sunday</dt><dd>8 am to 2 pm</dd>
+        </dl>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span data-year>2026</span> Kestrel Park Sports Club Inc. All rights reserved.</p>
+      <p>Designed and built by Saurabh Shah for ICT726.</p>
+      <p class="disclaimer">Kestrel Park Sports Club is a fictional business created for a university assignment. All names, quotes, prices, fixtures and contact details are placeholders, and all artwork was made for this site.</p>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</body>
+</html>
